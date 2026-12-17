@@ -1,0 +1,1684 @@
+{
+  "format": 1,
+  "packs": [
+    {
+      "animated": false,
+      "id": "fluent3d",
+      "licence": "MIT",
+      "source": "microsoft/fluentui-emoji (3D)",
+      "stickers": [
+        {
+          "emoji": [
+            "🥇"
+          ],
+          "file": "packs/fluent3d/1st_place_medal.webp",
+          "id": "1st_place_medal",
+          "keywords": [
+            "gold",
+            "first"
+          ],
+          "sha256": "9e8d3f2214da1b36470c6507bd35dad0042eb93b3bcdd764131c56d79e76c89a",
+          "size": 17946
+        },
+        {
+          "emoji": [
+            "😲"
+          ],
+          "file": "packs/fluent3d/astonished_face.webp",
+          "id": "astonished_face",
+          "keywords": [
+            "shock",
+            "wow"
+          ],
+          "sha256": "59a1126309ec920b9a919b1f7e7ae90e6b63ae03c7b82ebc75dae9f6cec87552",
+          "size": 18818
+        },
+        {
+          "emoji": [
+            "😁"
+          ],
+          "file": "packs/fluent3d/beaming_face_with_smiling_eyes.webp",
+          "id": "beaming_face_with_smiling_eyes",
+          "keywords": [
+            "beam",
+            "grin"
+          ],
+          "sha256": "db8dd9d0422c2e7d1e1638956b213b144ee3aef79ebe5f03c1141eb0c862a99d",
+          "size": 18050
+        },
+        {
+          "emoji": [
+            "🎂"
+          ],
+          "file": "packs/fluent3d/birthday_cake.webp",
+          "id": "birthday_cake",
+          "keywords": [
+            "cake",
+            "birthday"
+          ],
+          "sha256": "852323f4a5028954057e1df8edfcab644efde2afa66155ab4cf5d47d4da9fde9",
+          "size": 17792
+        },
+        {
+          "emoji": [
+            "💐"
+          ],
+          "file": "packs/fluent3d/bouquet.webp",
+          "id": "bouquet",
+          "keywords": [
+            "flowers",
+            "congrats"
+          ],
+          "sha256": "579f336633108ba593ff45128c2c6a36f0a293e92aa91d1a5a414b218c7ccbdc",
+          "size": 20938
+        },
+        {
+          "emoji": [
+            "💔"
+          ],
+          "file": "packs/fluent3d/broken_heart.webp",
+          "id": "broken_heart",
+          "keywords": [
+            "heartbreak",
+            "sad"
+          ],
+          "sha256": "4c0a996c1476028cc9884b139be59d1c49aa30f1892d96213995f41b009666cc",
+          "size": 21288
+        },
+        {
+          "emoji": [
+            "🐱"
+          ],
+          "file": "packs/fluent3d/cat_face.webp",
+          "id": "cat_face",
+          "keywords": [
+            "cat",
+            "kitty"
+          ],
+          "sha256": "60e65208c87f24b68a029cceac1d95d21e14b603a14ee1b48bad33d9a9be4450",
+          "size": 15588
+        },
+        {
+          "emoji": [
+            "👏"
+          ],
+          "file": "packs/fluent3d/clapping_hands.webp",
+          "id": "clapping_hands",
+          "keywords": [
+            "clap",
+            "bravo"
+          ],
+          "sha256": "0e9221a0c9307790adbbb29a017b728202935cb82dae0513841b121d1a979a4a",
+          "size": 19160
+        },
+        {
+          "emoji": [
+            "🥶"
+          ],
+          "file": "packs/fluent3d/cold_face.webp",
+          "id": "cold_face",
+          "keywords": [
+            "cold",
+            "freeze"
+          ],
+          "sha256": "55e4bb5dbf941d5377cdfa4cca58ef47fa8552ca1a670eee7213277e6924b8e1",
+          "size": 18878
+        },
+        {
+          "emoji": [
+            "😖"
+          ],
+          "file": "packs/fluent3d/confounded_face.webp",
+          "id": "confounded_face",
+          "keywords": [
+            "confused",
+            "ugh"
+          ],
+          "sha256": "7b298f9b4f8277e583ef5c9b6944633054671c1bb017eb6f05dfae4407f9c819",
+          "size": 18114
+        },
+        {
+          "emoji": [
+            "🤞"
+          ],
+          "file": "packs/fluent3d/crossed_fingers.webp",
+          "id": "crossed_fingers",
+          "keywords": [
+            "luck",
+            "hope"
+          ],
+          "sha256": "fc05d1e766ecc0cd23dc2d58121afa3c1723f46e721cf9273a0af166e4b22a24",
+          "size": 14802
+        },
+        {
+          "emoji": [
+            "😢"
+          ],
+          "file": "packs/fluent3d/crying_face.webp",
+          "id": "crying_face",
+          "keywords": [
+            "cry",
+            "sad"
+          ],
+          "sha256": "33a243f8f6d9aca8e6f3353c97eee535cb397f01e05c8a089b5cd31607123124",
+          "size": 20060
+        },
+        {
+          "emoji": [
+            "🐶"
+          ],
+          "file": "packs/fluent3d/dog_face.webp",
+          "id": "dog_face",
+          "keywords": [
+            "dog",
+            "puppy"
+          ],
+          "sha256": "c31a8b26f4bab74d3a2f89d2a9d52169d15b976bf2f7c41c8eb32e135138d62c",
+          "size": 13758
+        },
+        {
+          "emoji": [
+            "🤯"
+          ],
+          "file": "packs/fluent3d/exploding_head.webp",
+          "id": "exploding_head",
+          "keywords": [
+            "mind-blown",
+            "shock"
+          ],
+          "sha256": "62206beb2306d9a5462f8620155c63ddedaf4562bd39a141eaad39013c375b72",
+          "size": 22954
+        },
+        {
+          "emoji": [
+            "😘"
+          ],
+          "file": "packs/fluent3d/face_blowing_a_kiss.webp",
+          "id": "face_blowing_a_kiss",
+          "keywords": [
+            "kiss",
+            "love"
+          ],
+          "sha256": "53f50394394829f61548eb067718f34a77c3ea371b7306f490a59d07f2bfe8f8",
+          "size": 19920
+        },
+        {
+          "emoji": [
+            "😋"
+          ],
+          "file": "packs/fluent3d/face_savoring_food.webp",
+          "id": "face_savoring_food",
+          "keywords": [
+            "yum",
+            "tasty"
+          ],
+          "sha256": "d71503024628979777c0645be7424c271f2750f00453595de808a5acd22e452a",
+          "size": 18030
+        },
+        {
+          "emoji": [
+            "😱"
+          ],
+          "file": "packs/fluent3d/face_screaming_in_fear.webp",
+          "id": "face_screaming_in_fear",
+          "keywords": [
+            "scream",
+            "shock"
+          ],
+          "sha256": "3e105ba45a7dba1b04273541ffd02b447d94462f559efcc36632652c93c02566",
+          "size": 18716
+        },
+        {
+          "emoji": [
+            "🤭"
+          ],
+          "file": "packs/fluent3d/face_with_hand_over_mouth.webp",
+          "id": "face_with_hand_over_mouth",
+          "keywords": [
+            "oops",
+            "giggle"
+          ],
+          "sha256": "2561751c8c17e49baf1b39ede2e6299e09fcfed0a4524052ed9134bf86f0e7ec",
+          "size": 17402
+        },
+        {
+          "emoji": [
+            "😷"
+          ],
+          "file": "packs/fluent3d/face_with_medical_mask.webp",
+          "id": "face_with_medical_mask",
+          "keywords": [
+            "mask",
+            "sick"
+          ],
+          "sha256": "a37365e60d4d1fb7ea71a98485afce1419a0e87e266898e573b963179d74ad5d",
+          "size": 19120
+        },
+        {
+          "emoji": [
+            "😮"
+          ],
+          "file": "packs/fluent3d/face_with_open_mouth.webp",
+          "id": "face_with_open_mouth",
+          "keywords": [
+            "wow",
+            "surprise"
+          ],
+          "sha256": "d8ee57ec88afd3742991a5b37687c284de319382b856cd04ea8d9b27d4d084d5",
+          "size": 17658
+        },
+        {
+          "emoji": [
+            "🙄"
+          ],
+          "file": "packs/fluent3d/face_with_rolling_eyes.webp",
+          "id": "face_with_rolling_eyes",
+          "keywords": [
+            "eyeroll"
+          ],
+          "sha256": "f35cb31104fefd2e4faf45358e18e441f1c8b0c95bd5f3279bc8444e25561d3c",
+          "size": 16700
+        },
+        {
+          "emoji": [
+            "😂"
+          ],
+          "file": "packs/fluent3d/face_with_tears_of_joy.webp",
+          "id": "face_with_tears_of_joy",
+          "keywords": [
+            "lol",
+            "cry-laugh"
+          ],
+          "sha256": "141e88f2fc38555d8d1ab52e906bb9e0d8836c31da799ebb75b56d9e1255fb56",
+          "size": 19540
+        },
+        {
+          "emoji": [
+            "😛"
+          ],
+          "file": "packs/fluent3d/face_with_tongue.webp",
+          "id": "face_with_tongue",
+          "keywords": [
+            "tongue",
+            "playful"
+          ],
+          "sha256": "9ee73b66c34ace61323b6da2995f7c0ebcedd447210ebc5edfc3cb526c494be8",
+          "size": 18710
+        },
+        {
+          "emoji": [
+            "🔥"
+          ],
+          "file": "packs/fluent3d/fire.webp",
+          "id": "fire",
+          "keywords": [
+            "fire",
+            "lit"
+          ],
+          "sha256": "f1ae6d09e7bc0665161399a89e469ef4e9bd9fd6a5cbe8f3f5a2c975b1b915e5",
+          "size": 14410
+        },
+        {
+          "emoji": [
+            "💪"
+          ],
+          "file": "packs/fluent3d/flexed_biceps.webp",
+          "id": "flexed_biceps",
+          "keywords": [
+            "strong",
+            "muscle"
+          ],
+          "sha256": "e8c3afe0631566ed67e49e9f15dacde40f127b84d38cac0e76b8ef61b152aa82",
+          "size": 15768
+        },
+        {
+          "emoji": [
+            "😳"
+          ],
+          "file": "packs/fluent3d/flushed_face.webp",
+          "id": "flushed_face",
+          "keywords": [
+            "blush",
+            "oops"
+          ],
+          "sha256": "560e1c55a23861773f6f47aef44164b455444f57243ef7821bb60bf59c86ec41",
+          "size": 18502
+        },
+        {
+          "emoji": [
+            "🙏"
+          ],
+          "file": "packs/fluent3d/folded_hands.webp",
+          "id": "folded_hands",
+          "keywords": [
+            "thanks",
+            "pray"
+          ],
+          "sha256": "51700b01099607b3e59bb48b23c230404c9536f8d430a419af7507d5d7ed96ba",
+          "size": 12158
+        },
+        {
+          "emoji": [
+            "😀"
+          ],
+          "file": "packs/fluent3d/grinning_face.webp",
+          "id": "grinning_face",
+          "keywords": [
+            "grin",
+            "happy"
+          ],
+          "sha256": "c1d2ef1f5360381ef47c2604efb10d7c87c8ac96fc43a35d7043a341f168655b",
+          "size": 18652
+        },
+        {
+          "emoji": [
+            "😃"
+          ],
+          "file": "packs/fluent3d/grinning_face_with_big_eyes.webp",
+          "id": "grinning_face_with_big_eyes",
+          "keywords": [
+            "happy",
+            "joy"
+          ],
+          "sha256": "7a44b92252e83284cc242de79852ecbfbe6c249ee59b4ce7462f305f166cca21",
+          "size": 18608
+        },
+        {
+          "emoji": [
+            "😄"
+          ],
+          "file": "packs/fluent3d/grinning_face_with_smiling_eyes.webp",
+          "id": "grinning_face_with_smiling_eyes",
+          "keywords": [
+            "happy",
+            "smile"
+          ],
+          "sha256": "c12b5098992ff6844b6aff5417b163eb8015294676abb3675b7ef1e908176a75",
+          "size": 17500
+        },
+        {
+          "emoji": [
+            "😆"
+          ],
+          "file": "packs/fluent3d/grinning_squinting_face.webp",
+          "id": "grinning_squinting_face",
+          "keywords": [
+            "laugh",
+            "lol"
+          ],
+          "sha256": "68f42b5a68dd5c3efd3bbc692190f1aac4e332802e3ed1dc728bbd212fdd94b3",
+          "size": 17912
+        },
+        {
+          "emoji": [
+            "☕"
+          ],
+          "file": "packs/fluent3d/hot_beverage.webp",
+          "id": "hot_beverage",
+          "keywords": [
+            "coffee",
+            "tea"
+          ],
+          "sha256": "53dff1ee4967f9ccc93e51c6eb93d8ec59f86ee4d6834b9baa495f3452c16f8e",
+          "size": 16318
+        },
+        {
+          "emoji": [
+            "🥵"
+          ],
+          "file": "packs/fluent3d/hot_face.webp",
+          "id": "hot_face",
+          "keywords": [
+            "hot",
+            "heat"
+          ],
+          "sha256": "200df6e6f65fafa373d4e3c348ff8e11230dea0333c578f733347fe0bc443b95",
+          "size": 20050
+        },
+        {
+          "emoji": [
+            "💯"
+          ],
+          "file": "packs/fluent3d/hundred_points_symbol.webp",
+          "id": "hundred_points_symbol",
+          "keywords": [
+            "hundred",
+            "perfect"
+          ],
+          "sha256": "b8ac9cf381a7ab69c3a7a4ed410f910d354efa78bc32a980b3f49debba7a70de",
+          "size": 30356
+        },
+        {
+          "emoji": [
+            "😭"
+          ],
+          "file": "packs/fluent3d/loudly_crying_face.webp",
+          "id": "loudly_crying_face",
+          "keywords": [
+            "sob",
+            "cry"
+          ],
+          "sha256": "05a12ec56411714aa1eefbf41b2717c1e2c926a6a9726e4822cdba2ae6dfca35",
+          "size": 16930
+        },
+        {
+          "emoji": [
+            "👌"
+          ],
+          "file": "packs/fluent3d/ok_hand.webp",
+          "id": "ok_hand",
+          "keywords": [
+            "ok",
+            "perfect"
+          ],
+          "sha256": "8e7d917a49073e5ec2747a091b3dac774eae8f7e27a2964b118cef7efd44e9ee",
+          "size": 19094
+        },
+        {
+          "emoji": [
+            "🐼"
+          ],
+          "file": "packs/fluent3d/panda.webp",
+          "id": "panda",
+          "keywords": [
+            "panda"
+          ],
+          "sha256": "752bb44c99d87fc3b3bede066e81834cd6c564ec7c7210b29f989e7c353ad8ed",
+          "size": 15748
+        },
+        {
+          "emoji": [
+            "🎉"
+          ],
+          "file": "packs/fluent3d/party_popper.webp",
+          "id": "party_popper",
+          "keywords": [
+            "party",
+            "celebrate"
+          ],
+          "sha256": "5a8dbe7e0fc1de5a542327655b6edfcc0eb67a6b412243fac61b960d5fe191c9",
+          "size": 29358
+        },
+        {
+          "emoji": [
+            "🥳"
+          ],
+          "file": "packs/fluent3d/partying_face.webp",
+          "id": "partying_face",
+          "keywords": [
+            "party",
+            "celebrate"
+          ],
+          "sha256": "96c92cc1dd4db43e7b3740361f35f4cbd80c553d963fcfe10a08957375ff6360",
+          "size": 21906
+        },
+        {
+          "emoji": [
+            "🍕"
+          ],
+          "file": "packs/fluent3d/pizza.webp",
+          "id": "pizza",
+          "keywords": [
+            "pizza",
+            "food"
+          ],
+          "sha256": "2237541d9f83d65b6cb4a3db88fde2e1815741c189e191e4fabb7447666e2450",
+          "size": 15034
+        },
+        {
+          "emoji": [
+            "🥺"
+          ],
+          "file": "packs/fluent3d/pleading_face.webp",
+          "id": "pleading_face",
+          "keywords": [
+            "please",
+            "puppy-eyes"
+          ],
+          "sha256": "a45d8c9888b5d13fb5a93c6f8d364fd65855d21c19564b2c12cd42088824e937",
+          "size": 19596
+        },
+        {
+          "emoji": [
+            "😡"
+          ],
+          "file": "packs/fluent3d/pouting_face.webp",
+          "id": "pouting_face",
+          "keywords": [
+            "angry",
+            "mad"
+          ],
+          "sha256": "9a3ba8b85f477679880b3071c5850ed2b99bb73b234d8f6396e6be475a574807",
+          "size": 18856
+        },
+        {
+          "emoji": [
+            "🙌"
+          ],
+          "file": "packs/fluent3d/raised_hands.webp",
+          "id": "raised_hands",
+          "keywords": [
+            "hooray",
+            "celebrate"
+          ],
+          "sha256": "d1a37ca9bb9e8a23eb2f84626b7bcf58120a00497e6ffb33ae85e4ad7c64135b",
+          "size": 22776
+        },
+        {
+          "emoji": [
+            "❤"
+          ],
+          "file": "packs/fluent3d/red_heart.webp",
+          "id": "red_heart",
+          "keywords": [
+            "love",
+            "heart"
+          ],
+          "sha256": "775ad8702101e29a7d1a9d696bbcbee445972cccc7456bf7bdb67dd038856f72",
+          "size": 14808
+        },
+        {
+          "emoji": [
+            "🚀"
+          ],
+          "file": "packs/fluent3d/rocket.webp",
+          "id": "rocket",
+          "keywords": [
+            "rocket",
+            "launch"
+          ],
+          "sha256": "f7cff8b58bf2f5a2a342a9bfe0dc50450c9a5159db43cfc6ac513fb420c20ed5",
+          "size": 18636
+        },
+        {
+          "emoji": [
+            "🤣"
+          ],
+          "file": "packs/fluent3d/rolling_on_the_floor_laughing.webp",
+          "id": "rolling_on_the_floor_laughing",
+          "keywords": [
+            "rofl",
+            "laugh"
+          ],
+          "sha256": "72899193494e8971c851ec508142b2b45f0e32159928c8e94afb683acaa68215",
+          "size": 20714
+        },
+        {
+          "emoji": [
+            "🤫"
+          ],
+          "file": "packs/fluent3d/shushing_face.webp",
+          "id": "shushing_face",
+          "keywords": [
+            "shh",
+            "quiet"
+          ],
+          "sha256": "39da722e54411d3b76c615c521401bf7fc75208c7cd865b9d8d0008c68dd696a",
+          "size": 18700
+        },
+        {
+          "emoji": [
+            "😴"
+          ],
+          "file": "packs/fluent3d/sleeping_face.webp",
+          "id": "sleeping_face",
+          "keywords": [
+            "sleep",
+            "zzz"
+          ],
+          "sha256": "96d5eb9fedfeea8bff48fb79ad8d01ab58460738dd40b5cfb7e3031f7d987a4d",
+          "size": 20128
+        },
+        {
+          "emoji": [
+            "😍"
+          ],
+          "file": "packs/fluent3d/smiling_face_with_heart_eyes.webp",
+          "id": "smiling_face_with_heart_eyes",
+          "keywords": [
+            "love",
+            "adore"
+          ],
+          "sha256": "76f8eff615c996431a2a323804e975c385632156707bfd504a5f507342d3034f",
+          "size": 18336
+        },
+        {
+          "emoji": [
+            "🥰"
+          ],
+          "file": "packs/fluent3d/smiling_face_with_hearts.webp",
+          "id": "smiling_face_with_hearts",
+          "keywords": [
+            "love",
+            "hearts"
+          ],
+          "sha256": "87f9b469583ad33c36dc1ad25eb7ce913d7c7adfdc06a4b0ea61f9a2ea9f7ea8",
+          "size": 21390
+        },
+        {
+          "emoji": [
+            "😊"
+          ],
+          "file": "packs/fluent3d/smiling_face_with_smiling_eyes.webp",
+          "id": "smiling_face_with_smiling_eyes",
+          "keywords": [
+            "blush",
+            "happy"
+          ],
+          "sha256": "dce8917cbfcccf5089b6a01b5d75a5a27343ffc22727150134cb2b7ce7976d8f",
+          "size": 17272
+        },
+        {
+          "emoji": [
+            "😏"
+          ],
+          "file": "packs/fluent3d/smirking_face.webp",
+          "id": "smirking_face",
+          "keywords": [
+            "smirk",
+            "sly"
+          ],
+          "sha256": "cf18d37454a9fbd5ad1734a19266568b564a2902325f96a1cc504ed5339637bd",
+          "size": 18062
+        },
+        {
+          "emoji": [
+            "✨"
+          ],
+          "file": "packs/fluent3d/sparkles.webp",
+          "id": "sparkles",
+          "keywords": [
+            "sparkle",
+            "shiny"
+          ],
+          "sha256": "d5f9029427a50ed26993bf83ca357b6957d117339463e7cbbb61a1f3d7f821e0",
+          "size": 20868
+        },
+        {
+          "emoji": [
+            "💖"
+          ],
+          "file": "packs/fluent3d/sparkling_heart.webp",
+          "id": "sparkling_heart",
+          "keywords": [
+            "love",
+            "sparkle"
+          ],
+          "sha256": "f4b05d68d334055c3a0d7466e9d6120db40aca58e6d1758ed23b09e01b906e0a",
+          "size": 18166
+        },
+        {
+          "emoji": [
+            "😜"
+          ],
+          "file": "packs/fluent3d/squinting_face_with_tongue.webp",
+          "id": "squinting_face_with_tongue",
+          "keywords": [
+            "wink",
+            "crazy"
+          ],
+          "sha256": "8b0baa22c40bbecaa5a310a48dbc2878401e75659c838ba59e246db6a6b537f2",
+          "size": 17600
+        },
+        {
+          "emoji": [
+            "🤩"
+          ],
+          "file": "packs/fluent3d/star_struck.webp",
+          "id": "star_struck",
+          "keywords": [
+            "star",
+            "excited"
+          ],
+          "sha256": "3a3376a56da32e755fd84a098ca993e372a3a174d1ce0e7f92347c7b3cc5bb0a",
+          "size": 19526
+        },
+        {
+          "emoji": [
+            "🤔"
+          ],
+          "file": "packs/fluent3d/thinking_face.webp",
+          "id": "thinking_face",
+          "keywords": [
+            "think",
+            "hmm"
+          ],
+          "sha256": "60cd8ed8cf49cb77e5e97e3ea73415fd3eb67f35c14ae7562d2cf542c779dacf",
+          "size": 19908
+        },
+        {
+          "emoji": [
+            "👎"
+          ],
+          "file": "packs/fluent3d/thumbs_down.webp",
+          "id": "thumbs_down",
+          "keywords": [
+            "dislike",
+            "no"
+          ],
+          "sha256": "01de9df788543c0d17166a7d13dd639eec06d199080700874cc60e59e8e29e51",
+          "size": 13390
+        },
+        {
+          "emoji": [
+            "👍"
+          ],
+          "file": "packs/fluent3d/thumbs_up.webp",
+          "id": "thumbs_up",
+          "keywords": [
+            "like",
+            "ok"
+          ],
+          "sha256": "1466899ac192505d3e8202f4809e80a5ac6fa1812f6966f6f3a37f3972e118af",
+          "size": 13640
+        },
+        {
+          "emoji": [
+            "🏆"
+          ],
+          "file": "packs/fluent3d/trophy.webp",
+          "id": "trophy",
+          "keywords": [
+            "win",
+            "trophy"
+          ],
+          "sha256": "79c0eb71f30efe8ec8e0fffa6e705581a2a67ff5ed1f465c48a1cbd9273cece0",
+          "size": 16516
+        },
+        {
+          "emoji": [
+            "😒"
+          ],
+          "file": "packs/fluent3d/unamused_face.webp",
+          "id": "unamused_face",
+          "keywords": [
+            "meh",
+            "unimpressed"
+          ],
+          "sha256": "437d01b33ef46df4df810a830851356abc45d6288a4bb1e77b5e273ba1bda399",
+          "size": 18074
+        },
+        {
+          "emoji": [
+            "👋"
+          ],
+          "file": "packs/fluent3d/waving_hand.webp",
+          "id": "waving_hand",
+          "keywords": [
+            "hi",
+            "bye"
+          ],
+          "sha256": "c11b8d4979ebcb7ad30fb0e6cbab33ea53d9e145bb4095dbcc5ae1194c62469b",
+          "size": 26168
+        },
+        {
+          "emoji": [
+            "😉"
+          ],
+          "file": "packs/fluent3d/winking_face.webp",
+          "id": "winking_face",
+          "keywords": [
+            "wink"
+          ],
+          "sha256": "09e3950ab970726fba89b494946a5d92a8d990f8b973f5381182b7093fc5d4a6",
+          "size": 19178
+        },
+        {
+          "emoji": [
+            "🤪"
+          ],
+          "file": "packs/fluent3d/zany_face.webp",
+          "id": "zany_face",
+          "keywords": [
+            "crazy",
+            "goofy"
+          ],
+          "sha256": "27e9c1dd554a0efce925145a07fbff7f11a560c736243e3fa1e3f8d87964d8f2",
+          "size": 21346
+        }
+      ],
+      "title": "Fluent 3D"
+    },
+    {
+      "animated": false,
+      "id": "noto3d",
+      "licence": "Apache-2.0 (images; font OFL-1.1)",
+      "source": "googlefonts/noto-emoji (3D renders)",
+      "stickers": [
+        {
+          "emoji": [
+            "🥇"
+          ],
+          "file": "packs/noto3d/1st_place_medal.webp",
+          "id": "1st_place_medal",
+          "keywords": [
+            "gold",
+            "first"
+          ],
+          "sha256": "b0967134e552596506140bb058178790bb34ec486451e3d80e9684e94882cf4d",
+          "size": 20190
+        },
+        {
+          "emoji": [
+            "😲"
+          ],
+          "file": "packs/noto3d/astonished_face.webp",
+          "id": "astonished_face",
+          "keywords": [
+            "shock",
+            "wow"
+          ],
+          "sha256": "b8ade6dd0448d0c3b7e0cab9ff5789887a33baf7a0aa35308645ccd74fb17b29",
+          "size": 19748
+        },
+        {
+          "emoji": [
+            "😁"
+          ],
+          "file": "packs/noto3d/beaming_face_with_smiling_eyes.webp",
+          "id": "beaming_face_with_smiling_eyes",
+          "keywords": [
+            "beam",
+            "grin"
+          ],
+          "sha256": "55baba0fa6bff6121251fb1a96877b0c9cc4095d7284e4813741148d5507c679",
+          "size": 22004
+        },
+        {
+          "emoji": [
+            "🎂"
+          ],
+          "file": "packs/noto3d/birthday_cake.webp",
+          "id": "birthday_cake",
+          "keywords": [
+            "cake",
+            "birthday"
+          ],
+          "sha256": "4c74374d5c8e14e8f0e11fb7df61a9f36c3b002171e3a1a0a79f89011305c248",
+          "size": 24352
+        },
+        {
+          "emoji": [
+            "💐"
+          ],
+          "file": "packs/noto3d/bouquet.webp",
+          "id": "bouquet",
+          "keywords": [
+            "flowers",
+            "congrats"
+          ],
+          "sha256": "13d79f794f72965140c9d631fca50e38281d3df2642e87c6d69be6fcf65d22e2",
+          "size": 27954
+        },
+        {
+          "emoji": [
+            "💔"
+          ],
+          "file": "packs/noto3d/broken_heart.webp",
+          "id": "broken_heart",
+          "keywords": [
+            "heartbreak",
+            "sad"
+          ],
+          "sha256": "b270241a67c7361d3b9da1b69e078093fecfa7351bfb4ce212d9b600ac973d64",
+          "size": 20580
+        },
+        {
+          "emoji": [
+            "🐱"
+          ],
+          "file": "packs/noto3d/cat_face.webp",
+          "id": "cat_face",
+          "keywords": [
+            "cat",
+            "kitty"
+          ],
+          "sha256": "fb398816c7a28a7b0adf0c5ffea03cd41e617172c4a5b4ed9d215560bdb83e45",
+          "size": 22290
+        },
+        {
+          "emoji": [
+            "👏"
+          ],
+          "file": "packs/noto3d/clapping_hands.webp",
+          "id": "clapping_hands",
+          "keywords": [
+            "clap",
+            "bravo"
+          ],
+          "sha256": "50524744644f8e6275993bda175a78ac9f8a71a42d7a9a0f77f56ba33ddb5fbe",
+          "size": 27272
+        },
+        {
+          "emoji": [
+            "🥶"
+          ],
+          "file": "packs/noto3d/cold_face.webp",
+          "id": "cold_face",
+          "keywords": [
+            "cold",
+            "freeze"
+          ],
+          "sha256": "3f3b1eebc262feecc0f2127d86feb62930aa2fa28e326f0a1a4e8e2759ea5313",
+          "size": 25842
+        },
+        {
+          "emoji": [
+            "😖"
+          ],
+          "file": "packs/noto3d/confounded_face.webp",
+          "id": "confounded_face",
+          "keywords": [
+            "confused",
+            "ugh"
+          ],
+          "sha256": "6b6d66cf917e365f299656b7d7d7df8732cefc6b66083f4d091ad13f51990cd1",
+          "size": 20220
+        },
+        {
+          "emoji": [
+            "🤞"
+          ],
+          "file": "packs/noto3d/crossed_fingers.webp",
+          "id": "crossed_fingers",
+          "keywords": [
+            "luck",
+            "hope"
+          ],
+          "sha256": "f29a84b0d014a746569df266e02b47fdaf480d613a69a0c5b065f1bff841858c",
+          "size": 16932
+        },
+        {
+          "emoji": [
+            "😢"
+          ],
+          "file": "packs/noto3d/crying_face.webp",
+          "id": "crying_face",
+          "keywords": [
+            "cry",
+            "sad"
+          ],
+          "sha256": "a412d113bd48d37dfc15f3f81562b73fa18daea26f582c4b6a1cafcfe5723845",
+          "size": 20780
+        },
+        {
+          "emoji": [
+            "🐶"
+          ],
+          "file": "packs/noto3d/dog_face.webp",
+          "id": "dog_face",
+          "keywords": [
+            "dog",
+            "puppy"
+          ],
+          "sha256": "30a19a5ae6b8200066bc43361fcd40941d7c66602e73b35bd3ba15d63f5efc96",
+          "size": 18534
+        },
+        {
+          "emoji": [
+            "🤯"
+          ],
+          "file": "packs/noto3d/exploding_head.webp",
+          "id": "exploding_head",
+          "keywords": [
+            "mind-blown",
+            "shock"
+          ],
+          "sha256": "e2ac38bfc8cc5e3e18bceae0fb7b1a286394fab543b6cfdc9bbe72a67a27cd18",
+          "size": 33536
+        },
+        {
+          "emoji": [
+            "😘"
+          ],
+          "file": "packs/noto3d/face_blowing_a_kiss.webp",
+          "id": "face_blowing_a_kiss",
+          "keywords": [
+            "kiss",
+            "love"
+          ],
+          "sha256": "682fbda771bf6badbee291f48525f71e6cc95cc9198ff0977dc105fe8d32afa2",
+          "size": 20542
+        },
+        {
+          "emoji": [
+            "😋"
+          ],
+          "file": "packs/noto3d/face_savoring_food.webp",
+          "id": "face_savoring_food",
+          "keywords": [
+            "yum",
+            "tasty"
+          ],
+          "sha256": "61cc2efb568ac38e89f8ace25409f197672801d02d99e48c4c9c9847460bc7b7",
+          "size": 20102
+        },
+        {
+          "emoji": [
+            "😱"
+          ],
+          "file": "packs/noto3d/face_screaming_in_fear.webp",
+          "id": "face_screaming_in_fear",
+          "keywords": [
+            "scream",
+            "shock"
+          ],
+          "sha256": "122155f3cf50da30d85589e0753e0d9462b26d0ac7e26cec836ae57b385c2b46",
+          "size": 21880
+        },
+        {
+          "emoji": [
+            "🤭"
+          ],
+          "file": "packs/noto3d/face_with_hand_over_mouth.webp",
+          "id": "face_with_hand_over_mouth",
+          "keywords": [
+            "oops",
+            "giggle"
+          ],
+          "sha256": "8d643765df98dc701a41be24f13d354734125d79b96dd52053581ec011283c73",
+          "size": 22398
+        },
+        {
+          "emoji": [
+            "😷"
+          ],
+          "file": "packs/noto3d/face_with_medical_mask.webp",
+          "id": "face_with_medical_mask",
+          "keywords": [
+            "mask",
+            "sick"
+          ],
+          "sha256": "c0f3370646ea5033e50b46a106311e97bf6118b33540be0104a1ecd54a166f15",
+          "size": 20090
+        },
+        {
+          "emoji": [
+            "😮"
+          ],
+          "file": "packs/noto3d/face_with_open_mouth.webp",
+          "id": "face_with_open_mouth",
+          "keywords": [
+            "wow",
+            "surprise"
+          ],
+          "sha256": "84659033499fca68baa884e0c7e5f8e798979640524ed25a31825ee490722428",
+          "size": 18606
+        },
+        {
+          "emoji": [
+            "🙄"
+          ],
+          "file": "packs/noto3d/face_with_rolling_eyes.webp",
+          "id": "face_with_rolling_eyes",
+          "keywords": [
+            "eyeroll"
+          ],
+          "sha256": "226a27a0c1c764ee8ac9ab753293bb5c94cd99cd14d02d1b7058f2e088ccf667",
+          "size": 18870
+        },
+        {
+          "emoji": [
+            "😂"
+          ],
+          "file": "packs/noto3d/face_with_tears_of_joy.webp",
+          "id": "face_with_tears_of_joy",
+          "keywords": [
+            "lol",
+            "cry-laugh"
+          ],
+          "sha256": "febedeaee173731bc9da2eb8fc1b6e46dbea079b0ceb97a9f42883050c563e89",
+          "size": 21448
+        },
+        {
+          "emoji": [
+            "😛"
+          ],
+          "file": "packs/noto3d/face_with_tongue.webp",
+          "id": "face_with_tongue",
+          "keywords": [
+            "tongue",
+            "playful"
+          ],
+          "sha256": "f1487527daf334dd27a05f63c5c2f60de5bf6be119a8781d9ba3f3422a44fc5b",
+          "size": 19252
+        },
+        {
+          "emoji": [
+            "🔥"
+          ],
+          "file": "packs/noto3d/fire.webp",
+          "id": "fire",
+          "keywords": [
+            "fire",
+            "lit"
+          ],
+          "sha256": "7b47b24869327d6593afe5cf98617f392ce54c8e7c4166adf1f4e0eb2a7dcd29",
+          "size": 16292
+        },
+        {
+          "emoji": [
+            "💪"
+          ],
+          "file": "packs/noto3d/flexed_biceps.webp",
+          "id": "flexed_biceps",
+          "keywords": [
+            "strong",
+            "muscle"
+          ],
+          "sha256": "71d05bf17250c45e2143cff806a27997b456ae6146d38cc6551c3c740d0f4c99",
+          "size": 17850
+        },
+        {
+          "emoji": [
+            "😳"
+          ],
+          "file": "packs/noto3d/flushed_face.webp",
+          "id": "flushed_face",
+          "keywords": [
+            "blush",
+            "oops"
+          ],
+          "sha256": "0eb3df5e45dab3dd01c576546b090821a3cd5916790d7a76348b541c2df996fd",
+          "size": 22072
+        },
+        {
+          "emoji": [
+            "🙏"
+          ],
+          "file": "packs/noto3d/folded_hands.webp",
+          "id": "folded_hands",
+          "keywords": [
+            "thanks",
+            "pray"
+          ],
+          "sha256": "399c0d29fe6b1508be55b434b3e5ef336bec8eb03d1a5a69af83a23c7860f5bf",
+          "size": 19362
+        },
+        {
+          "emoji": [
+            "😀"
+          ],
+          "file": "packs/noto3d/grinning_face.webp",
+          "id": "grinning_face",
+          "keywords": [
+            "grin",
+            "happy"
+          ],
+          "sha256": "825646757afa24a009aaf3e818782dbdbb5e6e9831af7dcb2709bccb62c235fa",
+          "size": 20632
+        },
+        {
+          "emoji": [
+            "😃"
+          ],
+          "file": "packs/noto3d/grinning_face_with_big_eyes.webp",
+          "id": "grinning_face_with_big_eyes",
+          "keywords": [
+            "happy",
+            "joy"
+          ],
+          "sha256": "73f8bb53fcbcf212f96b82985e883daa3ebebc83e1980aac0ffdf5faff7069da",
+          "size": 21156
+        },
+        {
+          "emoji": [
+            "😄"
+          ],
+          "file": "packs/noto3d/grinning_face_with_smiling_eyes.webp",
+          "id": "grinning_face_with_smiling_eyes",
+          "keywords": [
+            "happy",
+            "smile"
+          ],
+          "sha256": "addbcd98057d6409ad23e3f3fe63b9888e5aa9ad4e3b724e07f9cdd266034c47",
+          "size": 20932
+        },
+        {
+          "emoji": [
+            "😆"
+          ],
+          "file": "packs/noto3d/grinning_squinting_face.webp",
+          "id": "grinning_squinting_face",
+          "keywords": [
+            "laugh",
+            "lol"
+          ],
+          "sha256": "1402afc6433fc5d5ed3e922634098c23a35e97fe08662d88c3f238888f6b8023",
+          "size": 22100
+        },
+        {
+          "emoji": [
+            "☕"
+          ],
+          "file": "packs/noto3d/hot_beverage.webp",
+          "id": "hot_beverage",
+          "keywords": [
+            "coffee",
+            "tea"
+          ],
+          "sha256": "003cfe9a2fac2e1f71c3b2eb7d4ee561180338545117d12f6e66f1ec177208d7",
+          "size": 25110
+        },
+        {
+          "emoji": [
+            "🥵"
+          ],
+          "file": "packs/noto3d/hot_face.webp",
+          "id": "hot_face",
+          "keywords": [
+            "hot",
+            "heat"
+          ],
+          "sha256": "94159284fc9c5e7c62e9bec4c37040113b8634523fe5316d7ebe08bf5ce9e60f",
+          "size": 19742
+        },
+        {
+          "emoji": [
+            "💯"
+          ],
+          "file": "packs/noto3d/hundred_points_symbol.webp",
+          "id": "hundred_points_symbol",
+          "keywords": [
+            "hundred",
+            "perfect"
+          ],
+          "sha256": "a167dfbadff401fc94fbf30d360cd644a88fffd64743cc0c6736463f088d4780",
+          "size": 41534
+        },
+        {
+          "emoji": [
+            "😭"
+          ],
+          "file": "packs/noto3d/loudly_crying_face.webp",
+          "id": "loudly_crying_face",
+          "keywords": [
+            "sob",
+            "cry"
+          ],
+          "sha256": "7472898904a04265f5e32f16d46bca49ab0f2537b0bdd04d112b5233c0d09603",
+          "size": 25754
+        },
+        {
+          "emoji": [
+            "👌"
+          ],
+          "file": "packs/noto3d/ok_hand.webp",
+          "id": "ok_hand",
+          "keywords": [
+            "ok",
+            "perfect"
+          ],
+          "sha256": "4afb78e363ce707727a9f19854ad2d43fd58d19ca88c04daae5d78f30616b22a",
+          "size": 18542
+        },
+        {
+          "emoji": [
+            "🐼"
+          ],
+          "file": "packs/noto3d/panda.webp",
+          "id": "panda",
+          "keywords": [
+            "panda"
+          ],
+          "sha256": "40fd5fb10944fadc9a49ed749936f0b46e52f0fe88e51c092f981da6de6d1d69",
+          "size": 16960
+        },
+        {
+          "emoji": [
+            "🎉"
+          ],
+          "file": "packs/noto3d/party_popper.webp",
+          "id": "party_popper",
+          "keywords": [
+            "party",
+            "celebrate"
+          ],
+          "sha256": "45f71e2edabfc89872e0e25859ae94de637973749fe1eeec6d3f9cb04868b7a7",
+          "size": 37750
+        },
+        {
+          "emoji": [
+            "🥳"
+          ],
+          "file": "packs/noto3d/partying_face.webp",
+          "id": "partying_face",
+          "keywords": [
+            "party",
+            "celebrate"
+          ],
+          "sha256": "82013e79c69fe9b7ed5353a29251c7b13e947f36acb0a9bf7ee69882c26e88da",
+          "size": 29182
+        },
+        {
+          "emoji": [
+            "🍕"
+          ],
+          "file": "packs/noto3d/pizza.webp",
+          "id": "pizza",
+          "keywords": [
+            "pizza",
+            "food"
+          ],
+          "sha256": "426cf1a6aae08c2b7b41a6d692336f003b81d1ca967ce9ffb3699423f07f0917",
+          "size": 26584
+        },
+        {
+          "emoji": [
+            "🥺"
+          ],
+          "file": "packs/noto3d/pleading_face.webp",
+          "id": "pleading_face",
+          "keywords": [
+            "please",
+            "puppy-eyes"
+          ],
+          "sha256": "dbe02d2a7521fe059f47288c46fb35e9a8d98d0b5aa238667686d6ad87334f67",
+          "size": 21528
+        },
+        {
+          "emoji": [
+            "😡"
+          ],
+          "file": "packs/noto3d/pouting_face.webp",
+          "id": "pouting_face",
+          "keywords": [
+            "angry",
+            "mad"
+          ],
+          "sha256": "9dd3f0d9bf949bd7c9e099ed511df03403b7f7e3ca3f533fed9e5c87c3f9ef56",
+          "size": 18208
+        },
+        {
+          "emoji": [
+            "🙌"
+          ],
+          "file": "packs/noto3d/raised_hands.webp",
+          "id": "raised_hands",
+          "keywords": [
+            "hooray",
+            "celebrate"
+          ],
+          "sha256": "bfb8b2cc69cbd47f7d561326abc00392ce1a87b2b51790e05a894e2e12228065",
+          "size": 27884
+        },
+        {
+          "emoji": [
+            "❤"
+          ],
+          "file": "packs/noto3d/red_heart.webp",
+          "id": "red_heart",
+          "keywords": [
+            "love",
+            "heart"
+          ],
+          "sha256": "f59cbe36f0fffeb80b3fd808a92a37fb54642a06cb2dee124790df657d95b2fa",
+          "size": 14328
+        },
+        {
+          "emoji": [
+            "🚀"
+          ],
+          "file": "packs/noto3d/rocket.webp",
+          "id": "rocket",
+          "keywords": [
+            "rocket",
+            "launch"
+          ],
+          "sha256": "a1492dae334f2287f0ceef35d8072bff6e53fdbc3b0925f59e8654caf89b04ed",
+          "size": 26392
+        },
+        {
+          "emoji": [
+            "🤣"
+          ],
+          "file": "packs/noto3d/rolling_on_the_floor_laughing.webp",
+          "id": "rolling_on_the_floor_laughing",
+          "keywords": [
+            "rofl",
+            "laugh"
+          ],
+          "sha256": "a4e7a03f471c97b85e650f97288eb55961475f4361fec05aa725cded82c57edd",
+          "size": 27088
+        },
+        {
+          "emoji": [
+            "🤫"
+          ],
+          "file": "packs/noto3d/shushing_face.webp",
+          "id": "shushing_face",
+          "keywords": [
+            "shh",
+            "quiet"
+          ],
+          "sha256": "23d082797a48608eee7dc8edbbea885e905a3aa58b43f055614330024ee9e3ee",
+          "size": 20290
+        },
+        {
+          "emoji": [
+            "😴"
+          ],
+          "file": "packs/noto3d/sleeping_face.webp",
+          "id": "sleeping_face",
+          "keywords": [
+            "sleep",
+            "zzz"
+          ],
+          "sha256": "275489b4bccba8d42f70c915fc48fb07ef86d6bdde9dee180a518c0bb0fc6e19",
+          "size": 20892
+        },
+        {
+          "emoji": [
+            "😍"
+          ],
+          "file": "packs/noto3d/smiling_face_with_heart_eyes.webp",
+          "id": "smiling_face_with_heart_eyes",
+          "keywords": [
+            "love",
+            "adore"
+          ],
+          "sha256": "7ade74df5a79b4e58440f6115b9ffaebff5efbfba997574619f1d45f4616d6dd",
+          "size": 20832
+        },
+        {
+          "emoji": [
+            "🥰"
+          ],
+          "file": "packs/noto3d/smiling_face_with_hearts.webp",
+          "id": "smiling_face_with_hearts",
+          "keywords": [
+            "love",
+            "hearts"
+          ],
+          "sha256": "ed84e6756a1d64cf2337a703953377896ffd617154b3797206caa0244296bc73",
+          "size": 24118
+        },
+        {
+          "emoji": [
+            "😊"
+          ],
+          "file": "packs/noto3d/smiling_face_with_smiling_eyes.webp",
+          "id": "smiling_face_with_smiling_eyes",
+          "keywords": [
+            "blush",
+            "happy"
+          ],
+          "sha256": "2a81491e4e5da11bb2068f6788fb2b5d4793e1001d8ddf0bf5474c578cfc352f",
+          "size": 19102
+        },
+        {
+          "emoji": [
+            "😏"
+          ],
+          "file": "packs/noto3d/smirking_face.webp",
+          "id": "smirking_face",
+          "keywords": [
+            "smirk",
+            "sly"
+          ],
+          "sha256": "5b86623b11b358450dbce260f3c433c03fa47ecf1d55a471935a9adcdec30103",
+          "size": 19506
+        },
+        {
+          "emoji": [
+            "✨"
+          ],
+          "file": "packs/noto3d/sparkles.webp",
+          "id": "sparkles",
+          "keywords": [
+            "sparkle",
+            "shiny"
+          ],
+          "sha256": "8a908735d7caefbb9e7a22de17400704ecce16c57f6ecdffa5d40d92cb324a12",
+          "size": 21874
+        },
+        {
+          "emoji": [
+            "💖"
+          ],
+          "file": "packs/noto3d/sparkling_heart.webp",
+          "id": "sparkling_heart",
+          "keywords": [
+            "love",
+            "sparkle"
+          ],
+          "sha256": "5afc3fadf316a162de663295edbf24136cd821ff8018deab24ec95f0755426d9",
+          "size": 19682
+        },
+        {
+          "emoji": [
+            "😜"
+          ],
+          "file": "packs/noto3d/squinting_face_with_tongue.webp",
+          "id": "squinting_face_with_tongue",
+          "keywords": [
+            "wink",
+            "crazy"
+          ],
+          "sha256": "8d59081d7297f511ac53dd2aee49d3e54cdedefc8794f9680ac65327358d1515",
+          "size": 20842
+        },
+        {
+          "emoji": [
+            "🤩"
+          ],
+          "file": "packs/noto3d/star_struck.webp",
+          "id": "star_struck",
+          "keywords": [
+            "star",
+            "excited"
+          ],
+          "sha256": "1450e7535d512cdf1df8db000f46e49a85e0354183004390e35d74b917f6e6ad",
+          "size": 24180
+        },
+        {
+          "emoji": [
+            "🤔"
+          ],
+          "file": "packs/noto3d/thinking_face.webp",
+          "id": "thinking_face",
+          "keywords": [
+            "think",
+            "hmm"
+          ],
+          "sha256": "4056cf5c865fd44b65735acf57735dc261e1a203f55455ce5f2dbe0006b2a2a1",
+          "size": 22074
+        },
+        {
+          "emoji": [
+            "👎"
+          ],
+          "file": "packs/noto3d/thumbs_down.webp",
+          "id": "thumbs_down",
+          "keywords": [
+            "dislike",
+            "no"
+          ],
+          "sha256": "f66bd4698b483f5e2c2a6b869d0985c3bbc6e53b82bc449de9b6d0b5ed08dd27",
+          "size": 16882
+        },
+        {
+          "emoji": [
+            "👍"
+          ],
+          "file": "packs/noto3d/thumbs_up.webp",
+          "id": "thumbs_up",
+          "keywords": [
+            "like",
+            "ok"
+          ],
+          "sha256": "5579d7682a29cf8f5c32c7516899bf8a4569302eb45ad3ed07df6c552ef4dad2",
+          "size": 17410
+        },
+        {
+          "emoji": [
+            "🏆"
+          ],
+          "file": "packs/noto3d/trophy.webp",
+          "id": "trophy",
+          "keywords": [
+            "win",
+            "trophy"
+          ],
+          "sha256": "b2e6bb197febb833d0a9530afa35306dc153286408a2db62894ddcbb308f45fe",
+          "size": 23634
+        },
+        {
+          "emoji": [
+            "😒"
+          ],
+          "file": "packs/noto3d/unamused_face.webp",
+          "id": "unamused_face",
+          "keywords": [
+            "meh",
+            "unimpressed"
+          ],
+          "sha256": "12637e1eadb9bed723c170e927b0795f591302ccbe261eb6695c4975b785e3b3",
+          "size": 19398
+        },
+        {
+          "emoji": [
+            "👋"
+          ],
+          "file": "packs/noto3d/waving_hand.webp",
+          "id": "waving_hand",
+          "keywords": [
+            "hi",
+            "bye"
+          ],
+          "sha256": "d3474be9465eaf5fa81848a6deefae17b9ee48cfd091a9bde54a17d24dc3df40",
+          "size": 33498
+        },
+        {
+          "emoji": [
+            "😉"
+          ],
+          "file": "packs/noto3d/winking_face.webp",
+          "id": "winking_face",
+          "keywords": [
+            "wink"
+          ],
+          "sha256": "647369c46157632c5014ee2e9a69beb6ffdb81fcb8dc5e39649fd7d1e921e2e3",
+          "size": 19604
+        },
+        {
+          "emoji": [
+            "🤪"
+          ],
+          "file": "packs/noto3d/zany_face.webp",
+          "id": "zany_face",
+          "keywords": [
+            "crazy",
+            "goofy"
+          ],
+          "sha256": "a46e62879c6bc9ba9415c82e3eac2c3bfb3d8b5183139e8620dfbf4e5ded5b0a",
+          "size": 23718
+        }
+      ],
+      "title": "Noto 3D"
+    }
+  ],
+  "toolchain": {
+    "cwebp": "1.6.0"
+  }
+}
