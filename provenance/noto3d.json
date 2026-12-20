@@ -1,0 +1,578 @@
+{
+  "1st_place_medal": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f947.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "6e090a513c296954365421f6c31e9ed74a1eb9ef38fa9b76621688c8693e39df"
+  },
+  "astonished_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f632.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "e12e26781b51f6e49d8f8e8c824879e5b7c50f1227f894bfd0dd594bcce51cbc"
+  },
+  "beaming_face_with_smiling_eyes": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f601.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "fb08736dd2d97fcab9bcd439e30fc0cd06e8f5efeda999c4e58cec053bf6be78"
+  },
+  "birthday_cake": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f382.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "53e27b06c3e99328430556fc6a3e1004fbb3dcddb7568706bd8d18279a5a9712"
+  },
+  "bouquet": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f490.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "3e2799623ed217f5c2928e5ac302f7593d55806ba9c3f87b5a50882127df5fa4"
+  },
+  "broken_heart": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f494.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "33244cb18845565b77382394bef4d98facb3b5568b51597fe4f6d9a8284385a9"
+  },
+  "cat_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f431.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "b7f1e2aa097c00846000e09a604d4737a94297e0e091eefc382abecf1ecee6cb"
+  },
+  "clapping_hands": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f44f.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "dfea16c03a63a1b2bebf3c4b4488d11565700b9f9ac5a26065e601b31f5a60dd"
+  },
+  "cold_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f976.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "cb9ca7ca252e55a87a548536d6fc4dd56c53958d66a4cb49723aa98a9fe0fcb0"
+  },
+  "confounded_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f616.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "aed00ffec98442983bfedfa4a9c6f158ca2b04edf0848dc6e86bcdb588ac827c"
+  },
+  "crossed_fingers": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f91e.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "b9f9b86364ce33a02e893ed2ccbb0fc2edc8e73a19751ad3b61f96e84f0d4f18"
+  },
+  "crying_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f622.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "dac2f073e61c1a1f2c462b03f3c22291e6c011d89a2ef0cd5fc5fa48af2b9673"
+  },
+  "dog_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f436.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "a04ca772097f488a766f84a2fae5be771efaf720d72d20ebb51d0bb410e265fb"
+  },
+  "exploding_head": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f92f.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "14abe6d5e07ac68eb193aa8f912d8788064a46e18489cc34c4b3007e2bf94713"
+  },
+  "face_blowing_a_kiss": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f618.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "2a9cca4d4ef26b8c1d6f10b9a85d758912e6daeb6d686b1d5b30da01c20b16fe"
+  },
+  "face_savoring_food": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f60b.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "50a0d5731f1fb33929fbaeee3234564e154d2dd01f482da8c8afb42322886ebb"
+  },
+  "face_screaming_in_fear": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f631.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "4dea50764246f2a06bf16ecd270094b682e35b7ef789a983a2ef17653c9c8e02"
+  },
+  "face_with_hand_over_mouth": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f92d.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "25ae7d79ed90663d124f0b081a8ac63826b44265685380f2a1c7b2266e7d4def"
+  },
+  "face_with_medical_mask": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f637.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "4d28977f68b38f3c866b38834ed566b29375f49a32deafd2266e1988a5518b56"
+  },
+  "face_with_open_mouth": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f62e.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "98659997cc1b375b291a39c843e5dc98b8c832fdfcbe48126b8c7be74ab4671f"
+  },
+  "face_with_rolling_eyes": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f644.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "34c177e214a320569b6bba4fc43712ef6d8855421ee8f4f666293b3584aa830a"
+  },
+  "face_with_tears_of_joy": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f602.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "a944b28971aa69a699a611bf3541c18bcc7b68f5ab43dab5801485a57a65c6c1"
+  },
+  "face_with_tongue": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f61b.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "73b5f1689d3b3b0ad6e9f5cd3a9e16edd15e45ce1b0693b330f8b95c4b99cb5f"
+  },
+  "fire": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f525.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "2eeb34414c928524a1cf05bab0a07e62316b1ed1124a8dce7f0216b8c92fcb67"
+  },
+  "flexed_biceps": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f4aa.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "14e10aaaaabfa7a918d95de345f042f78fa75326c0b3484228f72ce7c91dabfc"
+  },
+  "flushed_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f633.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "668de7b69c85ec0fecc7a1b0b7583c06bb42c5bbd36946c4df2cc2590b160f73"
+  },
+  "folded_hands": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f64f.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "75fe64c4a53a790d3ad9ef5d004d37e3e68bb00157725c1a6c2840bdd51d73cb"
+  },
+  "grinning_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f600.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "7028b70311ec7c6738f93f5234904d2c076a6dcbb5a5434ff8df2a093915726b"
+  },
+  "grinning_face_with_big_eyes": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f603.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "460865ac06eeeebe617e97501440250efc8be0f9c56e815b67a2ac6ed9a49fce"
+  },
+  "grinning_face_with_smiling_eyes": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f604.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "7cf8e412fe44cd3e6796bd757ac3c4b3fc3586e93520a6abedd80ad5ffe076fb"
+  },
+  "grinning_squinting_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f606.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "f29f9836e2606a18c6afa93cf13a150d7ed1b5b9214ddd943de9d3c4308a0ddb"
+  },
+  "hot_beverage": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u2615.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "8dfc51491904004b2b55f26a00070ece252c590a09e3a8cf3293e938d80831b6"
+  },
+  "hot_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f975.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "4e82bb635fcc2f6b2a6c20661efaf68272a842c2ccccc4c045fb999813db0142"
+  },
+  "hundred_points_symbol": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f4af.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "73beb7be19e357c86afcd843e870eeaa2cb321930643c9919fa8b919e71b4109"
+  },
+  "loudly_crying_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f62d.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "cebd238abb540f2c0c3e9997473a0479609931212470ac189f5121a44178bf3e"
+  },
+  "ok_hand": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f44c.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "96e07983816bb377306d9ae9ea1b180f6ba16a38875488c3fce1d1be57ce7b16"
+  },
+  "panda": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f43c.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "84548df30b4e319c9c2065dd36fd0dd94c30aa3cf87d694667fc63af5b32b706"
+  },
+  "party_popper": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f389.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "52872bed01a52ba31f1d8b458724cf38ec56b2eda0520b9239dded4405dcc48b"
+  },
+  "partying_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f973.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "eebf44c5a4e7af6a8f0813241be6f8745a0903d1fd4cd3725f7bbe23ebdb8f9e"
+  },
+  "pizza": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f355.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "eba2f2f1fea87c84432a95a97bf7f884fb27f14f853b3a6e80f3048d3b831e0a"
+  },
+  "pleading_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f97a.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "416530bc3a59c2ba8a2fc3c84e1be086867fc241e8472b533c23aed2250e1221"
+  },
+  "pouting_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f621.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "400c19bbcc2d004b57c4b33014b3f5694d5c598756cafbc2c1835a3d92352207"
+  },
+  "raised_hands": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f64c.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "293150cf231f428f264535d22e1bdafff9d406db51aefb3bb44e0ae5e2c902f7"
+  },
+  "red_heart": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u2764.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "f3812158737fc22a25e2277b586e95b464a73c9ee07f42cbb685613af4ef4ad9"
+  },
+  "rocket": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f680.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "7b4711ed742e7c872b97e12e3b3d16e42f32fb050d7ae3ba3d52335b4c69bb2d"
+  },
+  "rolling_on_the_floor_laughing": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f923.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "0d88d0b824cbec91f36c85dc27113d939f1a9462c14b19c9601c7eb08bd483ce"
+  },
+  "shushing_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f92b.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "5e9b92690813d55633047b7a6950787059e72c6f7378be771ae235130ff23481"
+  },
+  "sleeping_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f634.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "fa2da54c44e0d9282580b60b90cd9d3c371dfbe605456d7c6b67c9657bf0ee93"
+  },
+  "smiling_face_with_heart_eyes": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f60d.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "04e2c2a6d5c51b301444eaa43a186c162b03316d1d490ba69d8cf0e7ffddfe8f"
+  },
+  "smiling_face_with_hearts": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f970.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "50d5d89c8434c37996ba53331474be7c4ff554acf4f15272b2079ca3ac9c0e7f"
+  },
+  "smiling_face_with_smiling_eyes": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f60a.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "47856209b2fe0b98deb338fba6c3d6258e9922de2001867dc0af19ca820aa995"
+  },
+  "smirking_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f60f.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "58e6df4d2a13a23e064af2ced711b9ef1a1044696166308b39f5d414dc73ebd0"
+  },
+  "sparkles": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u2728.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "5ecbc59d915cb344f6b6311e3b61edcde9782d1a0d052cc9deb5a659c8f92c14"
+  },
+  "sparkling_heart": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f496.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "2d27807abd6488422765ce44a2754d6ae7cddd70d9f09e240412d8f668242843"
+  },
+  "squinting_face_with_tongue": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f61c.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "ffd447d0bea1fad598fd9a88c6b185c9b9cf2729e49ef3b3f25fb2f67e31c4b7"
+  },
+  "star_struck": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f929.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "1df3d022db353f50a0b063c2890c5e00e06df8dd6a5153ed81710291cbf68a2b"
+  },
+  "thinking_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f914.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "af7c05f777a0920ad5e894bf366ca7c48d0277a033c240b9c2780ccb3b1670a3"
+  },
+  "thumbs_down": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f44e.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "cf8317aa613be4d406c6969c75bbe166b1f9e1de88ba48b812f4f3bcbffc0709"
+  },
+  "thumbs_up": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f44d.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "733941a8776e15e034a67c24405bddaccb4bb2603ace38b40e0a9335b15cbf5a"
+  },
+  "trophy": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f3c6.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "8bd60eb9b6b3bfaa39eaa38d206f7e63be8fe86f6593dadffbefdc6d774eae3f"
+  },
+  "unamused_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f612.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "159dddbab9f2e8981870171ff02b622d5f3579db588bec3efca325e8ffd2b591"
+  },
+  "waving_hand": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f44b.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "723fee082b6bff2f11fb69f1d21f2c3df4386249fac7b897642914511aa2bcd7"
+  },
+  "winking_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f609.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "ecf4d5bcff58d9ab69fa6ffeb8db1433404ed3d57247bb666df607b1056608ba"
+  },
+  "zany_face": {
+    "encoder": "cwebp 1.6.0",
+    "flags": "-quiet -resize 512 0 -metadata none",
+    "quality": 88,
+    "source_commit": "3f09871afd5de7289104b2feb6192f5c196af32a",
+    "source_path": "3D/png/512/emoji_u1f92a.png",
+    "source_repo": "googlefonts/noto-emoji",
+    "source_sha256": "b3b0a33ae603a0a5013fe2315627cc22d50ddca7031a36f4ff0f7b04581cf41a"
+  }
+}

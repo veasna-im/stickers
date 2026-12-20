@@ -1,0 +1,43 @@
+name: verify
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Candidate (this change)
+        uses: actions/checkout@v4
+        with:
+          path: candidate
+      # The baseline is the protected branch as it was before this change, taken from GitHub,
+      # never from the pull request's files, so a change cannot rewrite what it is compared to.
+      - name: Baseline (protected main before this change)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+          path: baseline
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # The verifier and tests come from the baseline when it has them, so a change cannot
+      # weaken the check that judges it. The first change that adds them runs its own copy.
+      - name: Tests
+        working-directory: candidate
+        run: python3 -m unittest discover -s tests -v
+      - name: Published stickers unchanged, only additions
+        run: |
+          set -euo pipefail
+          if git -C baseline cat-file -e HEAD:scripts/verify.py 2>/dev/null; then
+            git -C baseline show HEAD:scripts/verify.py > verify_base.py
+            git -C baseline show HEAD:scripts/stickerlib.py > stickerlib.py
+            python3 verify_base.py --root candidate --baseline baseline
+          else
+            python3 candidate/scripts/verify.py --root candidate --baseline baseline
+          fi
